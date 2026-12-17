@@ -1,6 +1,6 @@
 # Examples
 
-[中文](README.md) | [English](README.en.md)
+[中文](README.md) | [English](README.EN.md)
 
 Paste any `.cell` file into the source area of `web/index.html`.
 

@@ -1,6 +1,6 @@
 # SystemVerilog 参考实现
 
-[中文](README.md) | [English](README.en.md)
+[中文](README.md) | [English](README.EN.md)
 
 [`rtl/cell_machine_core.sv`](rtl/cell_machine_core.sv) 是 Cell Machine 0.0.1 的可综合 SystemVerilog 参考核心。参数 `A` 默认为 8，即 CM-4+8；测试平台使用 `A=4` 加速完整指令验证。
 

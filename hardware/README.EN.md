@@ -1,6 +1,6 @@
 # SystemVerilog Reference Implementation
 
-[中文](README.md) | [English](README.en.md)
+[中文](README.md) | [English](README.EN.md)
 
 [`rtl/cell_machine_core.sv`](rtl/cell_machine_core.sv) is the synthesizable SystemVerilog reference core for Cell Machine 0.0.1. Parameter `A` defaults to 8 (CM-4+8); the testbench uses `A=4` for a compact full-instruction test.
 

@@ -1,6 +1,6 @@
 # Cell Machine
 
-[中文](README.md) | [English](README.en.md)
+[中文](README.md) | [English](README.EN.md)
 
 **Cell Machine** 是一种有限、持续、可组合的最小计算单元。它不是一台被缩小的通用计算机，而是构成更大计算系统的可复用“计算细胞”。
 
@@ -203,13 +203,13 @@ D01 @01
 
 ```text
 cell-machine/
-├── README.md / README.en.md
+├── README.md / README.EN.md
 ├── docs/
 │   ├── concept.md / concept.en.md
 │   ├── hardware.md / hardware.en.md
 │   └── specification.md / specification.en.md
 ├── examples/
-│   ├── README.md / README.en.md
+│   ├── README.md / README.EN.md
 │   ├── 4+4/
 │   ├── bracket-sugar.cell
 │   ├── collatz.cell

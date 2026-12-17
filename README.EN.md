@@ -1,6 +1,6 @@
 # Cell Machine
 
-[中文](README.md) | [English](README.en.md)
+[中文](README.md) | [English](README.EN.md)
 
 **Cell Machine** is a finite, continuous, composable minimal computing unit. It is not a shrunken general-purpose computer, but a reusable “computing cell” from which larger systems can be built.
 
@@ -146,7 +146,7 @@ The compiler handles whitespace and comments, default operands, `*`, relative `[
 
 ```text
 cell-machine/
-├── README.md / README.en.md
+├── README.md / README.EN.md
 ├── docs/          # concept, specification, and hardware notes (zh/en)
 ├── examples/      # runnable .cell programs and bilingual index
 ├── hardware/
